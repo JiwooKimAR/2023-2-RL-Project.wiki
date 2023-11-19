@@ -10,6 +10,7 @@ python learn_policy.py \
 --embedding_size 128 \
 --batch_size 20 \
 --temperature 0.1 \ 
+
 temperature 0.0은 사용 불가
 
 epochs를 10으로 설정했지만 두번째 에폭에서 batch loss가 nan이 되어 학습 중단
